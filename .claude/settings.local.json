@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(npm install)",
+      "Bash(npm run dev:*)",
+      "Bash(cat:*)",
+      "Bash(npm run build:*)",
+      "Bash(npm run preview:*)",
+      "Bash(timeout /t 3 /nobreak)",
+      "Bash(ren \"c:\\\\Users\\\\kiyos_000\\\\Desktop\\\\Swatchr\\\\src\\\\hooks\\\\useDarkMode.js\" \"useDarkMode.jsx\")",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
